@@ -1,41 +1,36 @@
-# Python Chatbot 🤖
+# Python
 
-A simple command-line chatbot built in Python to practice Python fundamentals such as conditional statements, loops, user input, and basic arithmetic operations.
+A collection of Python projects, programming exercises and experiments as I develop my Python skills.
 
-## Features
+## Projects
 
-- 👋 Greets the user
-- 👋 Says goodbye
-- ➕ Performs addition
-- ➖ Performs subtraction
-- ✖️ Performs multiplication
-- ➗ Performs division
-- ⚠️ Handles invalid user input gracefully
+### Beginner Projects
+- **Calculator** – A basic calculator implemented in Python.
 
+### Chatbot
+- **Python Chatbot** – An introductory chatbot project exploring basic conversational logic.
 
-## How to Run
+### Data Analysis
+- **Solar Energy Data Analysis** – Exploring illustrative solar irradiance and power generation data using NumPy, Pandas and Matplotlib.
 
-1. Clone this repository.
-2. Open a terminal in the project folder.
-3. Run:
+## Technologies & Libraries
 
-```bash
-python main.py
-```
+- Python
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
 
-## Project Structure
+## Current Learning Focus
 
-```
-python_chatbot/
-├── main.py
-├── README.md
-└── .gitignore
-```
+- Python programming
+- Data analysis and visualisation
+- Machine learning fundamentals
+- Renewable energy applications of data science
 
-## Future Improvements
+## About
 
-- Add more conversational responses
-- Support advanced mathematical operations
+This repository documents my progress through Python programming, from beginner exercises to more involved technical projects. Projects and experiments will be added as I continue learning.
 - Improve natural language understanding
 - Create a graphical user interface (GUI)
 
